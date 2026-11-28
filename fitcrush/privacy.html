@@ -46,7 +46,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: March 4, 2026</p>
+        <p class="last-updated">Last updated: November 28, 2026</p>
 
         <p>FitCrush ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
 
@@ -66,6 +66,14 @@
             <li>Daily stress check-in (emoji tap)</li>
             <li>Task completion feedback (too easy / just right / too hard)</li>
             <li>Display name (optional, for leaderboard)</li>
+            <li>Workouts you choose to log (type, duration, optional note) &mdash; stored on your device only</li>
+        </ul>
+
+        <p><strong>Anonymous Usage Data:</strong></p>
+        <ul>
+            <li>App events such as "onboarding completed", "task completed", or "paywall viewed", with small non-personal details (for example the level number, task category, or difficulty feedback).</li>
+            <li>This is collected through TelemetryDeck, a privacy-focused analytics service. It does not use advertising identifiers, does not track you across apps or websites, and cannot be used by us to identify you.</li>
+            <li>Usage data never includes your health data, your display name, workout notes, or feedback text.</li>
         </ul>
 
         <h2>How We Use Your Data</h2>
@@ -73,19 +81,21 @@
             <li><strong>Task Personalization:</strong> Your fitness level, goals, and HealthKit data determine which challenge you receive each day.</li>
             <li><strong>Progression Tracking:</strong> Completion history, streaks, and XP are stored to track your journey.</li>
             <li><strong>Leaderboard:</strong> If you opt in, your display name, weekly XP, and level are shared via Apple CloudKit for the social leaderboard.</li>
+            <li><strong>Improving the App:</strong> Anonymous usage data shows us where people get stuck so we can make the app easier to use.</li>
         </ul>
 
         <h2>Data Storage</h2>
         <ul>
             <li><strong>On-Device:</strong> All personal data (profile, task history, scores) is stored locally on your device using iOS UserDefaults.</li>
             <li><strong>Apple CloudKit:</strong> Leaderboard data (display name, XP, level, friend code) is stored in Apple's CloudKit service, tied to your iCloud account.</li>
-            <li><strong>No External Servers:</strong> We do not operate our own servers. We do not collect, transmit, or store your data on any third-party infrastructure.</li>
+            <li><strong>TelemetryDeck:</strong> Anonymous usage events are processed by TelemetryDeck (telemetrydeck.com). No personal or health data is sent.</li>
+            <li><strong>No Servers of Our Own:</strong> We do not operate our own servers. Your profile, health data, and task history never leave your device, apart from the leaderboard data described above.</li>
         </ul>
 
         <h2>Data We Do NOT Collect</h2>
         <ul>
             <li>We do not collect your real name, email, phone number, or address.</li>
-            <li>We do not use analytics, crash reporting, or tracking SDKs.</li>
+            <li>We do not use advertising or cross-app tracking SDKs, and we do not collect advertising identifiers.</li>
             <li>We do not serve advertisements.</li>
             <li>We do not sell, share, or monetize your data in any way.</li>
         </ul>
@@ -109,6 +119,14 @@
         <h2>Children's Privacy</h2>
         <p>FitCrush does not knowingly collect data from children under 13. The app is rated 4+ and does not require any personal information to use.</p>
 
+        <h2>Subscription & Purchase Data</h2>
+        <p>FitCrush offers an optional paid subscription (FitCrush Pro). Regarding purchase data:</p>
+        <ul>
+            <li><strong>Payment processing:</strong> All payments are handled entirely by Apple through the App Store. We do not collect, store, or have access to your payment information, credit card details, or billing address.</li>
+            <li><strong>Subscription status:</strong> Your subscription status is checked locally on your device via Apple's StoreKit framework. No subscription data is transmitted to external servers.</li>
+            <li><strong>Purchase history:</strong> We do not track or store your purchase history. Your subscription entitlements are managed by Apple and verified on-device.</li>
+        </ul>
+
         <h2>Changes to This Policy</h2>
         <p>We may update this policy from time to time. Changes will be reflected on this page with an updated date.</p>
 
@@ -117,7 +135,7 @@
         <a href="mailto:support@thunaiapp.com">support@thunaiapp.com</a></p>
 
         <div class="footer">
-            <p>&copy; 2026 Thunai Apps. FitCrush is an iOS app published by Thunai Apps.</p>
+            <p>&copy; 2026 Thunai Apps. <a href="/fitcrush/terms">Terms of Service</a> &middot; <a href="/fitcrush/support">Support</a></p>
         </div>
     </div>
 </body>
